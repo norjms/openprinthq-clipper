@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Artisan Hub</title><link rel="stylesheet" href="ui.css">
+<style>body{width:360px;padding:14px}.cover{width:72px;height:72px;object-fit:cover;border-radius:8px;flex:none;background:var(--line)}</style></head>
+<body>
+  <div class="row" style="justify-content:space-between;margin-bottom:8px"><h1>Artisan Hub</h1><button id="opts" class="small">Settings</button></div>
+  <div id="setup" hidden class="panel"><p>Connect the add-on to your hub first: the hub address and your add-on key (the hub's <b>Browser add-on</b> page makes one).</p><button class="primary" id="go-setup">Open settings</button></div>
+  <div id="main" hidden>
+    <p id="where" class="muted small"></p>
+    <div id="pv" class="panel" hidden>
+      <div class="row" style="align-items:flex-start;flex-wrap:nowrap"><img id="cover" class="cover" alt="" referrerpolicy="no-referrer">
+        <div style="min-width:0"><div id="plat" class="muted small"></div><div id="title" style="font-weight:700"></div><div id="by" class="muted small"></div>
+          <div class="row" style="margin-top:6px" id="chips"></div></div></div>
+      <p id="filesnote" class="note" hidden style="margin-top:10px"></p>
+      <label id="nonsell" hidden class="note" style="font-weight:400"><input type="checkbox" id="anyway"> This license does not allow selling prints. Import anyway (personal use, or you hold a commercial license)</label>
+    </div>
+    <div class="row" style="margin-top:10px"><button class="primary" id="add" disabled>Add to hub</button><button id="files" hidden>Send files</button><a id="open" class="btn" target="_blank" rel="noreferrer" hidden>Open in hub</a></div>
+    <p id="status" class="small" style="margin-top:8px"></p>
+  </div>
+  <script src="sites.js"></script>
+  <script src="popup.js"></script>
+</body></html>

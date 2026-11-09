@@ -1,0 +1,7 @@
+node_modules/
+dist/
+packages/
+web-ext-artifacts/
+.amo-upload-uuid
+*.pem
+.env

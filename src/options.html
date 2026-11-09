@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Artisan Hub Clipper settings</title><link rel="stylesheet" href="ui.css">
+<style>body{padding:24px}main{max-width:640px;margin:0 auto}</style></head>
+<body><main>
+  <h1>Artisan Hub Clipper</h1>
+  <p class="muted">Adds models from model sites to your Artisan Hub, with the designer's license and credit. On your hub open <b>Browser add-on</b> (in the menu), make an add-on key, and paste it here with the hub's address.</p>
+  <div class="panel">
+    <label for="hub">Hub address</label>
+    <input id="hub" type="url" placeholder="https://hub.example.com" autocomplete="off">
+    <label for="token">Add-on key</label>
+    <input id="token" type="password" placeholder="ahk_…" autocomplete="off">
+    <p class="muted small">Kept in this browser's extension storage, sent only to the hub address above. The key can only add models by link and send their files; revoke it on the hub at any time.</p>
+    <div class="row"><button class="primary" id="save">Save and test</button><button id="forget">Forget</button></div>
+    <p id="out" style="margin-top:10px"></p>
+  </div>
+  <h2>Sites</h2>
+  <table id="sites"><tbody></tbody></table>
+  <p class="muted small">Any other link (a direct STL, 3MF, STEP, OBJ or ZIP, or another model page) can be added from the toolbar button: the hub reads it itself.</p>
+</main>
+<script src="sites.js"></script>
+<script src="api.js"></script>
+<script src="options.js"></script>
+</body></html>

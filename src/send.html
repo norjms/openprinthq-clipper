@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Send files to Artisan Hub</title><link rel="stylesheet" href="ui.css">
+<style>body{padding:24px}main{max-width:640px;margin:0 auto}#drop{border:2px dashed var(--line);border-radius:12px;padding:28px;text-align:center;margin:12px 0}#drop.over{border-color:var(--brand)}</style></head>
+<body><main>
+  <h1>Send files to your hub</h1>
+  <p class="muted">For <a id="model" target="_blank" rel="noreferrer"></a>. Download the files on the model page (you are signed in there), then pick or drop them here: STL, 3MF, STEP, OBJ, F3D, SCAD or a ZIP of them. They are added to the model the hub imported from that page, and to its Manyfold folder.</p>
+  <div id="drop"><p>Drop files here, or</p><input type="file" id="pick" multiple accept=".stl,.3mf,.step,.stp,.obj,.f3d,.scad,.zip,.gcode,.bgcode"></div>
+  <div class="row"><button class="primary" id="send" disabled>Send</button><span id="list" class="muted small"></span></div>
+  <p id="out" style="margin-top:10px"></p>
+</main>
+<script src="sites.js"></script>
+<script src="api.js"></script>
+<script src="send.js"></script>
+</body></html>

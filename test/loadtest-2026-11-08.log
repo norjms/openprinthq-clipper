@@ -1,0 +1,23 @@
+extension loaded bnhidhcbgccgnhnacnoagakikocdjilh
+options: Connected to Artisan Prints as api:Playwright load test. Open a model page and press Add to hub.
+printables: (button text not readable: timed out; last message: '') | hub: [{'id': 4, 'code': 'PR-3161', 'name': '3D BENCHY', 'category': None, 'designer': 'Prusa Research', 'status': 'draft', 'favorite': False, 'thumb': '/media/5/thumb?v=affef279', 'large': '/media/5/large?v=affef279', 'images': 2, 'files': 1, 'sku': 'AP-PR-3161', 'price': None, 'live': False, 'on_woo': False, 'woo_status': None, 'license_ok': True, 'license_code': 'CC0', 'units': 111, 'makerworld_id': None, 'source_platform': 'printables', 'print_ready': False}]
+thangs: Added TH-56337: 0 file(s). Open in hub
+send page: chrome-extension://bnhidhcbgccgnhnacnoagakikocdjilh/send.html?url=https%3A%2F%2Fthangs.com
+send: Added 1 file(s) to TH-56337. Open in hub
+{
+ "options": "Connected to Artisan Prints as api:Playwright load test. Open a model page and press Add to hub.",
+ "printables": {
+  "button": "(button text not readable: timed out; last message: '')",
+  "hub": [
+   {
+    "id": 4,
+    "code": "PR-3161",
+    "name": "3D BENCHY",
+    "license_code": "CC0"
+   }
+  ]
+ },
+ "thangs": "Added TH-56337: 0 file(s). Open in hub",
+ "send_files": "Added 1 file(s) to TH-56337. Open in hub",
+ "popup": "Battle Armor Parrot Race Drone! | CC BY-NC 4.0\nCredit required"
+}
