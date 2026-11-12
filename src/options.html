@@ -1,22 +1,22 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>Artisan Hub Clipper settings</title><link rel="stylesheet" href="ui.css">
-<style>body{padding:24px}main{max-width:640px;margin:0 auto}</style></head>
-<body><main>
-  <h1>Artisan Hub Clipper</h1>
-  <p class="muted">Adds models from model sites to your Artisan Hub, with the designer's license and credit. On your hub open <b>Browser add-on</b> (in the menu), make an add-on key, and paste it here with the hub's address.</p>
-  <div class="panel">
-    <label for="hub">Hub address</label>
-    <input id="hub" type="url" placeholder="https://hub.example.com" autocomplete="off">
-    <label for="token">Add-on key</label>
-    <input id="token" type="password" placeholder="ahk_…" autocomplete="off">
-    <p class="muted small">Kept in this browser's extension storage, sent only to the hub address above. The key can only add models by link and send their files; revoke it on the hub at any time.</p>
-    <div class="row"><button class="primary" id="save">Save and test</button><button id="forget">Forget</button></div>
-    <p id="out" style="margin-top:10px"></p>
-  </div>
+<html lang="en" data-theme="glass-dark"><head><meta charset="utf-8"><title>ArtisanHub Clipper settings</title>
+<link rel="stylesheet" href="ui/fonts.css"><link rel="stylesheet" href="ui/theme.css"><link rel="stylesheet" href="ui/base.css"><link rel="stylesheet" href="ui.css"></head>
+<body class="ah-root ah-page"><div class="page"><main class="ah-glass ah-card">
+  <div class="head"><span class="ah-icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z M12 12l8-4.5 M12 12v9 M12 12L4 7.5"/></svg></span>
+    <div class="grow"><h1 class="ah-title">ArtisanHub Clipper</h1><div class="ah-muted" id="ver"></div></div></div>
+  <p class="ah-secondary">Adds models from model sites to your ArtisanHub, with the designer's license and credit. On your hub open <b>Browser add-on</b> (in the menu), make an add-on key, and paste it here with the hub's address.</p>
+  <div class="split"><div class="stack">
+  <div class="ah-field"><label for="hub">Hub address</label><input id="hub" class="ah-input" type="url" placeholder="https://hub.example.com" autocomplete="off"></div>
+  <div class="ah-field"><label for="token">Add-on key</label><input id="token" class="ah-input" type="password" placeholder="ahk_…" autocomplete="off">
+    <p class="ah-field-help">Kept in this browser's extension storage, sent only to the hub address above. The key can only add models by link and send their files; revoke it on the hub at any time.</p></div>
+  <div class="row"><button class="ah-btn ah-btn--primary" id="save">Save and test</button><button class="ah-btn ah-btn--ghost" id="forget">Forget</button></div>
+  <p id="out"></p>
+  </div><div class="stack">
   <h2>Sites</h2>
-  <table id="sites"><tbody></tbody></table>
-  <p class="muted small">Any other link (a direct STL, 3MF, STEP, OBJ or ZIP, or another model page) can be added from the toolbar button: the hub reads it itself.</p>
-</main>
+  <div class="list" id="sites"></div>
+  <p class="ah-muted">Any other link (a direct STL, 3MF, STEP, OBJ or ZIP, or another model page) can be added from the toolbar button: the hub reads it itself.</p>
+  </div></div>
+</main></div>
 <script src="sites.js"></script>
 <script src="api.js"></script>
 <script src="options.js"></script>

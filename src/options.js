@@ -9,14 +9,17 @@
   const s = await B.storage.local.get(['hub', 'token']);
   $('hub').value = s.hub || '';
   $('token').value = s.token || '';
-  const tb = $('sites').querySelector('tbody');
   for (const x of AHSites.SITES) {
-    const tr = document.createElement('tr');
-    tr.innerHTML = '<td></td><td></td>';
-    tr.children[0].textContent = x.label;
-    tr.children[1].textContent = x.files === 'hub' ? 'The hub downloads the files' : 'Files come from your signed-in browser (Send files)';
-    tb.appendChild(tr);
+    const row = document.createElement('div');
+    const name = document.createElement('b');
+    name.textContent = x.label;
+    const chip = document.createElement('span');
+    chip.className = 'ah-chip ' + (x.files === 'hub' ? 'ah-chip--ok' : 'ah-chip--live');
+    chip.textContent = x.files === 'hub' ? 'The hub downloads the files' : 'Files come from your signed-in browser (Send files)';
+    row.append(name, chip);
+    $('sites').appendChild(row);
   }
+  $('ver').textContent = 'Version ' + B.runtime.getManifest().version;
 
   $('save').onclick = async () => {
     let hub = $('hub').value.trim().replace(/\/+$/, '');

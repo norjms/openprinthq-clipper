@@ -1,7 +1,7 @@
-# Artisan Hub Clipper
+# ArtisanHub Clipper
 
 A browser add-on for Firefox, Chrome and Edge (one Manifest V3 code base) that adds 3D models to your
-[Artisan Hub](https://github.com/norjms/artisan-hub) from the page you are looking at, with the designer's license
+[ArtisanHub](https://github.com/norjms/artisan-hub) from the page you are looking at, with the designer's license
 and credit. It is the browser end of the hub's "add a model by URL" feature (`docs/add-by-url.md` in the hub repo).
 
 - **Add to hub** button on model pages (in the page, bottom right) and in the toolbar (preview first: title,
@@ -73,6 +73,8 @@ npm install
 npm test            # node:test: site matching, page capture (linkedom), hub client
 npm run lint        # builds, then web-ext lint on the Firefox build
 npm run package     # dist/ -> packages/artisan-hub-clipper-{chromium,firefox,source}-<version>.zip
+node test/screenshots.mjs <out> [--store]   # every page with sample data (needs playwright); --store redoes store/screenshots
+npm run sync-ui -- <artisanhub-ui checkout>  # copy the shared look (theme, base classes, fonts) into src/ui
 node scripts/build.mjs --hub http://127.0.0.1:8091 --out dist-test   # test build that already has a hub's permission
 ```
 

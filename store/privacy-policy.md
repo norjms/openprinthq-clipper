@@ -1,9 +1,9 @@
-# Artisan Hub Clipper privacy policy
+# ArtisanHub Clipper privacy policy
 
 Last updated: 8 November 2026
 
-Artisan Hub Clipper ("the add-on") is a browser extension that sends 3D models from model websites to the user's
-own Artisan Hub server.
+ArtisanHub Clipper ("the add-on") is a browser extension that sends 3D models from model websites to the user's
+own ArtisanHub server.
 
 ## What the add-on handles
 

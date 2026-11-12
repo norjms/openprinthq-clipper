@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.1.0 (2026-11-12)
+
+- The ArtisanHub look: the popup, the settings page and the send-files page use artisanhub-ui's glass-dark theme
+  (0.1.0), with Manrope and Sora bundled in the add-on (`src/ui/`, copied by `scripts/sync-ui.mjs`), so nothing is
+  fetched. Solid panels where the browser cannot blur.
+- Popup: the hub's address under the name, a larger model photo, the license and other facts as chips on the dark
+  underlay. Settings: the connection beside the list of sites, each with how its files arrive. Send files: a drop
+  zone with an upload icon.
+- The in-page button is a glass pill with the accent Add to hub and stroke icons instead of text symbols.
+- "Artisan Hub" is now "ArtisanHub" in the add-on and the store text.
+- `test/screenshots.mjs` renders every page with a stand-in for the extension APIs, in a landscape browser frame,
+  and fails on page scroll, clipped boxes, script errors, missing fonts, off-palette text or em dashes; `--store`
+  rewrites `store/screenshots/` at 1280 x 800.
+
 ## 1.0.0 (2026-11-08)
 
 First version.

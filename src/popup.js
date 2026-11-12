@@ -11,6 +11,7 @@
   const st = await ask({ type: 'status' });
   if (!st.ok || !st.data.configured) { $('setup').hidden = false; return; }
   $('main').hidden = false;
+  try { $('hubname').textContent = new URL(st.data.hub).host; } catch (e) { /* no address yet */ }
   // popup.html?url=<link> previews that link instead of the current tab (opened in a tab: tests, screenshots).
   const forced = new URLSearchParams(location.search).get('url');
   const [tab] = forced ? [null] : await B.tabs.query({ active: true, currentWindow: true });
@@ -32,7 +33,7 @@
   $('plat').textContent = d.platform_label || '';
   $('title').textContent = d.title || url;
   $('by').textContent = d.creator ? `by ${d.creator}` : '';
-  const chip = (t, c) => { const s = document.createElement('span'); s.className = 'chip ' + (c || ''); s.textContent = t; $('chips').appendChild(s); };
+  const chip = (t, c) => { const s = document.createElement('span'); s.className = 'ah-chip' + (c ? ' ah-chip--' + c : ''); s.textContent = t; $('chips').appendChild(s); };
   chip(d.license_label || d.license || 'License unknown', d.sellable ? 'ok' : 'bad');
   if (d.needs_credit) chip('Credit required');
   if (d.paid) chip('Paid', 'warn');

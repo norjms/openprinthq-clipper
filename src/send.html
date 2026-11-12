@@ -1,13 +1,18 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>Send files to Artisan Hub</title><link rel="stylesheet" href="ui.css">
-<style>body{padding:24px}main{max-width:640px;margin:0 auto}#drop{border:2px dashed var(--line);border-radius:12px;padding:28px;text-align:center;margin:12px 0}#drop.over{border-color:var(--brand)}</style></head>
-<body><main>
-  <h1>Send files to your hub</h1>
-  <p class="muted">For <a id="model" target="_blank" rel="noreferrer"></a>. Download the files on the model page (you are signed in there), then pick or drop them here: STL, 3MF, STEP, OBJ, F3D, SCAD or a ZIP of them. They are added to the model the hub imported from that page, and to its Manyfold folder.</p>
-  <div id="drop"><p>Drop files here, or</p><input type="file" id="pick" multiple accept=".stl,.3mf,.step,.stp,.obj,.f3d,.scad,.zip,.gcode,.bgcode"></div>
-  <div class="row"><button class="primary" id="send" disabled>Send</button><span id="list" class="muted small"></span></div>
-  <p id="out" style="margin-top:10px"></p>
-</main>
+<html lang="en" data-theme="glass-dark"><head><meta charset="utf-8"><title>Send files to ArtisanHub</title>
+<link rel="stylesheet" href="ui/fonts.css"><link rel="stylesheet" href="ui/theme.css"><link rel="stylesheet" href="ui/base.css"><link rel="stylesheet" href="ui.css">
+<style>#drop{border:1.5px dashed var(--ah-chip-live-line);border-radius:var(--ah-radius-choice);padding:32px 20px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+#drop.over{border-color:var(--ah-accent);background:var(--ah-chip-live-bg)}#drop svg{width:30px;height:30px;color:var(--ah-accent)}
+#pick{font:14px var(--ah-font-sans);color:var(--ah-text-2)}
+#pick::file-selector-button{font:600 14px var(--ah-font-sans);height:38px;padding:0 16px;margin-right:12px;border-radius:var(--ah-radius-btn);border:1px solid var(--ah-field-line);background:var(--ah-glass);color:var(--ah-text);cursor:pointer}</style></head>
+<body class="ah-root ah-page"><div class="page"><main class="ah-glass ah-card">
+  <h1 class="ah-title">Send files to your hub</h1>
+  <p class="ah-secondary">For <a id="model" target="_blank" rel="noreferrer"></a>. Download the files on the model page (you are signed in there), then pick or drop them here: STL, 3MF, STEP, OBJ, F3D, SCAD or a ZIP of them. They are added to the model the hub imported from that page, and to its Manyfold folder.</p>
+  <div id="drop"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3 M7 8l5-5 5 5 M5 21h14"/></svg>
+    <p>Drop files here, or</p><input type="file" id="pick" multiple accept=".stl,.3mf,.step,.stp,.obj,.f3d,.scad,.zip,.gcode,.bgcode"></div>
+  <div class="row"><button class="ah-btn ah-btn--primary" id="send" disabled>Send</button><span id="list" class="ah-muted"></span></div>
+  <p id="out"></p>
+</main></div>
 <script src="sites.js"></script>
 <script src="api.js"></script>
 <script src="send.js"></script>

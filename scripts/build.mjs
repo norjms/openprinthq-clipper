@@ -24,7 +24,7 @@ if (hubArg) {
 base.content_scripts[0].matches = [...sites.HOST_PATTERNS];
 
 const FILES = ['sites.js', 'capture.js', 'api.js', 'background.js', 'content.js', 'popup.html', 'popup.js',
-  'options.html', 'options.js', 'send.html', 'send.js', 'ui.css', 'icons'];
+  'options.html', 'options.js', 'send.html', 'send.js', 'ui.css', 'ui', 'icons'];
 
 function make(target, manifest) {
   const dir = join(out, target);

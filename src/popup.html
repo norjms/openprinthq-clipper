@@ -1,20 +1,23 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>Artisan Hub</title><link rel="stylesheet" href="ui.css">
-<style>body{width:360px;padding:14px}.cover{width:72px;height:72px;object-fit:cover;border-radius:8px;flex:none;background:var(--line)}</style></head>
-<body>
-  <div class="row" style="justify-content:space-between;margin-bottom:8px"><h1>Artisan Hub</h1><button id="opts" class="small">Settings</button></div>
-  <div id="setup" hidden class="panel"><p>Connect the add-on to your hub first: the hub address and your add-on key (the hub's <b>Browser add-on</b> page makes one).</p><button class="primary" id="go-setup">Open settings</button></div>
-  <div id="main" hidden>
-    <p id="where" class="muted small"></p>
-    <div id="pv" class="panel" hidden>
-      <div class="row" style="align-items:flex-start;flex-wrap:nowrap"><img id="cover" class="cover" alt="" referrerpolicy="no-referrer">
-        <div style="min-width:0"><div id="plat" class="muted small"></div><div id="title" style="font-weight:700"></div><div id="by" class="muted small"></div>
-          <div class="row" style="margin-top:6px" id="chips"></div></div></div>
-      <p id="filesnote" class="note" hidden style="margin-top:10px"></p>
-      <label id="nonsell" hidden class="note" style="font-weight:400"><input type="checkbox" id="anyway"> This license does not allow selling prints. Import anyway (personal use, or you hold a commercial license)</label>
+<html lang="en" data-theme="glass-dark"><head><meta charset="utf-8"><title>ArtisanHub</title>
+<link rel="stylesheet" href="ui/fonts.css"><link rel="stylesheet" href="ui/theme.css"><link rel="stylesheet" href="ui/base.css"><link rel="stylesheet" href="ui.css">
+<style>body{width:420px;padding:16px;min-height:0}.cover{width:100%;height:150px;object-fit:cover;border-radius:12px;display:block;background:var(--ah-panel)}
+#title{font-size:18px;font-weight:600;line-height:1.3;word-break:break-word}#by:not(:empty)+#plat:not(:empty)::before{content:" \00b7  "}</style></head>
+<body class="ah-root ah-page stack">
+  <div class="head"><span class="ah-icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z M12 12l8-4.5 M12 12v9 M12 12L4 7.5"/></svg></span>
+    <div class="grow"><b>ArtisanHub</b><div id="hubname" class="ah-muted"></div></div><button id="opts" class="ah-btn ah-btn--secondary ah-btn--sm">Settings</button></div>
+  <div id="setup" hidden class="ah-glass ah-card"><p>Connect the add-on to your hub first: the hub address and your add-on key (the hub's <b>Browser add-on</b> page makes one).</p><div class="row"><button class="ah-btn ah-btn--primary" id="go-setup">Open settings</button></div></div>
+  <div id="main" hidden class="stack">
+    <p id="where" class="ah-muted"></p>
+    <div id="pv" class="ah-glass ah-card" hidden>
+      <img id="cover" class="cover" alt="" referrerpolicy="no-referrer">
+      <div><div id="title"></div><div class="ah-muted"><span id="by"></span><span id="plat"></span></div></div>
+      <div class="row" id="chips"></div>
+      <p id="filesnote" class="ah-banner ah-banner--live small" hidden></p>
+      <label id="nonsell" hidden class="ah-banner check"><input type="checkbox" id="anyway"><span>This license does not allow selling prints. Import anyway (personal use, or you hold a commercial license)</span></label>
     </div>
-    <div class="row" style="margin-top:10px"><button class="primary" id="add" disabled>Add to hub</button><button id="files" hidden>Send files</button><a id="open" class="btn" target="_blank" rel="noreferrer" hidden>Open in hub</a></div>
-    <p id="status" class="small" style="margin-top:8px"></p>
+    <div class="row"><button class="ah-btn ah-btn--primary" id="add" disabled>Add to hub</button><button id="files" class="ah-btn ah-btn--secondary" hidden>Send files</button><a id="open" class="ah-btn ah-btn--ghost" target="_blank" rel="noreferrer" hidden>Open in hub</a></div>
+    <p id="status" class="small"></p>
   </div>
   <script src="sites.js"></script>
   <script src="popup.js"></script>

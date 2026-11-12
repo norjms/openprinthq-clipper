@@ -1,15 +1,16 @@
 {
   "name": "artisan-hub-clipper",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
-  "description": "Browser add-on (Firefox, Chrome, Edge) that adds 3D models from model sites to an Artisan Hub.",
+  "description": "Browser add-on (Firefox, Chrome, Edge) that adds 3D models from model sites to an ArtisanHub.",
   "license": "UNLICENSED",
   "scripts": {
     "build": "node scripts/build.mjs",
     "test": "node --test test/*.test.mjs",
     "lint": "npm run build && web-ext lint --source-dir dist/firefox --self-hosted",
     "package": "npm run build && node scripts/package.mjs",
-    "check": "npm test && npm run lint && npm run package"
+    "check": "npm test && npm run lint && npm run package",
+    "sync-ui": "node scripts/sync-ui.mjs"
   },
   "devDependencies": {
     "linkedom": "0.18.12",
