@@ -2,7 +2,7 @@
 // and the Manrope, Sora and JetBrains Mono files it bundles (SIL Open Font License 1.1) with their licences.
 // The app ships offline, so nothing is fetched at run time.
 //
-//   git clone https://github.com/norjms/artisanhub-ui openprinthq-ui && cd openprinthq-ui && git checkout v0.2.0 && npm ci
+//   git clone https://github.com/norjms/openprinthq-ui openprinthq-ui && cd openprinthq-ui && git checkout v0.2.0 && npm ci
 //   node scripts/sync-ui.mjs <openprinthq-ui checkout> [<destination folder>]
 import { copyFileSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
@@ -24,7 +24,7 @@ const LATIN = 'U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+
 
 rmSync(dest, { recursive: true, force: true });
 mkdirSync(join(dest, 'fonts'), { recursive: true });
-const head = `/* openprinthq-ui ${pkg.version} (MIT), https://github.com/norjms/artisanhub-ui. Copied by scripts/sync-ui.mjs; do not edit. */\n`;
+const head = `/* openprinthq-ui ${pkg.version} (MIT), https://github.com/norjms/openprinthq-ui. Copied by scripts/sync-ui.mjs; do not edit. */\n`;
 writeFileSync(join(dest, 'theme.css'), head + readFileSync(join(ui, 'dist', 'theme.css'), 'utf8'));
 writeFileSync(join(dest, 'base.css'), head + readFileSync(join(ui, 'src', 'lib', 'base.css'), 'utf8'));
 let css = head + '/* Fonts: SIL Open Font License 1.1, see fonts/*-OFL.txt. Latin subsets from @fontsource. */\n';

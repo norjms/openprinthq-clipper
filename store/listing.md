@@ -47,7 +47,7 @@ else, not transferred to third parties.
 
 **Firefox data collection:** `websiteContent` (required): the model page's details go to the user's own hub.
 
-**Support / homepage:** https://github.com/norjms/artisan-hub-clipper (private: use the hub's site or a public
+**Support / homepage:** https://github.com/norjms/openprinthq-clipper (private: use the hub's site or a public
 support page before listing publicly)
 
 **Privacy policy:** store/privacy-policy.md (host it at a public URL before submitting, for example
