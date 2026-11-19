@@ -1,9 +1,9 @@
-# ArtisanHub Clipper privacy policy
+# OpenPrintHQ Clipper privacy policy
 
 Last updated: 8 November 2026
 
-ArtisanHub Clipper ("the add-on") is a browser extension that sends 3D models from model websites to the user's
-own ArtisanHub server.
+OpenPrintHQ Clipper ("the add-on") is a browser extension that sends 3D models from model websites to the user's
+own OpenPrintHQ server.
 
 ## What the add-on handles
 

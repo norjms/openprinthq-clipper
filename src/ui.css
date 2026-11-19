@@ -1,4 +1,4 @@
-/* ArtisanHub Clipper pages: artisanhub-ui's glass-dark look (ui/theme.css, ui/base.css, ui/fonts.css), plus the few
+/* OpenPrintHQ Clipper pages: openprinthq-ui's glass-dark look (ui/theme.css, ui/base.css, ui/fonts.css), plus the few
    rules these pages need. Colours only through --ah-* values. */
 [hidden]{display:none !important}
 html{background:var(--ah-page)}

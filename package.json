@@ -1,8 +1,8 @@
 {
-  "name": "artisan-hub-clipper",
+  "name": "openprinthq-clipper",
   "version": "1.1.0",
   "private": true,
-  "description": "Browser add-on (Firefox, Chrome, Edge) that adds 3D models from model sites to an ArtisanHub.",
+  "description": "Browser add-on (Firefox, Chrome, Edge) that adds 3D models from model sites to an OpenPrintHQ.",
   "license": "UNLICENSED",
   "scripts": {
     "build": "node scripts/build.mjs",

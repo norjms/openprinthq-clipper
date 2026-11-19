@@ -6,7 +6,7 @@
 // extension APIs (no hub is contacted) and shown the way a person sees them: the toolbar popup over a neutral model
 // page inside a landscape browser frame, and the settings and send-files pages in a browser tab. Each check fails
 // when a page scrolls, a box clips its content, a script throws, Manrope did not load, text uses a colour outside
-// artisanhub-ui's text set, or the copy holds an em dash. --store also writes store/screenshots/ at 1280 x 800.
+// openprinthq-ui's text set, or the copy holds an em dash. --store also writes store/screenshots/ at 1280 x 800.
 import { chromium } from 'playwright';
 import { createServer } from 'node:http';
 import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync, existsSync } from 'node:fs';
@@ -99,8 +99,8 @@ const VIEWS = [
     popup: `ext/popup.html?state=nc&url=${encodeURIComponent('https://www.myminifactory.com/object/3d-print-articulated-dragon-12345')}` },
   { name: 'popup-not-set-up', title: '3DBenchy by CreativeTools', addr: MODEL, inner: 'model.html', popup: 'ext/popup.html?state=setup' },
   { name: 'button-on-a-model-page', title: '3DBenchy by CreativeTools', addr: MODEL, inner: 'model.html', store: '1-button-on-a-model-page' },
-  { name: 'settings', title: 'ArtisanHub Clipper settings', addr: 'ArtisanHub Clipper', inner: 'ext/options.html', store: '3-settings' },
-  { name: 'send-files', title: 'Send files to ArtisanHub', addr: 'ArtisanHub Clipper', inner: `ext/send.html?url=${encodeURIComponent('https://thangs.com/m/1058038')}`, store: '5-send-files' },
+  { name: 'settings', title: 'OpenPrintHQ Clipper settings', addr: 'OpenPrintHQ Clipper', inner: 'ext/options.html', store: '3-settings' },
+  { name: 'send-files', title: 'Send files to OpenPrintHQ', addr: 'OpenPrintHQ Clipper', inner: `ext/send.html?url=${encodeURIComponent('https://thangs.com/m/1058038')}`, store: '5-send-files' },
 ];
 for (const v of VIEWS) writeFileSync(join(stage, `${v.name}.html`), frame(v.title, v.addr, v.inner, v.popup));
 

@@ -1,15 +1,15 @@
 # Store listing text (all three stores)
 
-**Name:** ArtisanHub Clipper
+**Name:** OpenPrintHQ Clipper
 
 **Summary (132 characters max):**
-Add 3D models from Printables, Thingiverse, MakerWorld, Thangs, MyMiniFactory and Cults3D to your ArtisanHub, license included.
+Add 3D models from Printables, Thingiverse, MakerWorld, Thangs, MyMiniFactory and Cults3D to your OpenPrintHQ, license included.
 
 **Category:** Productivity (Chrome, Edge); Other / Productivity (Firefox: "Other")
 
 **Description:**
 
-ArtisanHub Clipper sends the 3D model you are looking at to your own ArtisanHub, the self-hosted catalogue
+OpenPrintHQ Clipper sends the 3D model you are looking at to your own OpenPrintHQ, the self-hosted catalogue
 that runs a 3D print shop: models, photos, print settings, licenses, store listings and the print farm.
 
 On a model page at Printables, Thingiverse, MakerWorld, Creality Cloud, Thangs, MyMiniFactory or Cults3D, press
@@ -25,9 +25,9 @@ to your hub, or lets you pick the files you downloaded.
 - Talks only to the hub address you enter, with a key you make on your hub that can only add models
 - No analytics, no tracking, no third-party servers
 
-Requires an ArtisanHub (self-hosted) and an add-on key from its Browser add-on page.
+Requires an OpenPrintHQ (self-hosted) and an add-on key from its Browser add-on page.
 
-**Single purpose (Chrome):** Add the 3D model on the current page to the user's own ArtisanHub.
+**Single purpose (Chrome):** Add the 3D model on the current page to the user's own OpenPrintHQ.
 
 **Permission justifications (Chrome / Edge):**
 - storage: keeps the hub address and the user's add-on key.

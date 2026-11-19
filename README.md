@@ -39,7 +39,7 @@ working when you leave the team or lose the right to add models. Revoke it on th
 
 Packages are built into `packages/` (and attached to each GitHub release):
 
-- **Chrome / Edge** (until the store listings exist): unzip `artisan-hub-clipper-chromium-<version>.zip`, open
+- **Chrome / Edge** (until the store listings exist): unzip `openprinthq-clipper-chromium-<version>.zip`, open
   `chrome://extensions` (or `edge://extensions`), turn on **Developer mode**, **Load unpacked**, pick the folder.
 - **Firefox**: a signed `.xpi` is needed for a normal install (see Store submission below: an unlisted signed build
   can be installed from a file). For testing: `about:debugging#/runtime/this-firefox` > **Load Temporary Add-on**
@@ -72,9 +72,9 @@ outside the model sites it can reach. "Connected to <team> as api:<key name>" me
 npm install
 npm test            # node:test: site matching, page capture (linkedom), hub client
 npm run lint        # builds, then web-ext lint on the Firefox build
-npm run package     # dist/ -> packages/artisan-hub-clipper-{chromium,firefox,source}-<version>.zip
+npm run package     # dist/ -> packages/openprinthq-clipper-{chromium,firefox,source}-<version>.zip
 node test/screenshots.mjs <out> [--store]   # every page with sample data (needs playwright); --store redoes store/screenshots
-npm run sync-ui -- <artisanhub-ui checkout>  # copy the shared look (theme, base classes, fonts) into src/ui
+npm run sync-ui -- <openprinthq-ui checkout>  # copy the shared look (theme, base classes, fonts) into src/ui
 node scripts/build.mjs --hub http://127.0.0.1:8091 --out dist-test   # test build that already has a hub's permission
 ```
 

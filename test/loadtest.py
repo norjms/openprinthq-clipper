@@ -1,4 +1,4 @@
-"""Load test of the Artisan Hub Clipper (Chromium, unpacked) against the NON-PRODUCTION hub on 127.0.0.1:8091."""
+"""Load test of the OpenPrintHQ Clipper (Chromium, unpacked) against the NON-PRODUCTION hub on 127.0.0.1:8091."""
 import json, sys, time, urllib.request
 from playwright.sync_api import sync_playwright
 
@@ -94,7 +94,7 @@ with sync_playwright() as p:
     page = ctx.new_page()
     cdp = ctx.new_cdp_session(page)
     page.goto("https://www.printables.com/model/3161-3d-benchy", wait_until="domcontentloaded", timeout=60000)
-    page.wait_for_selector("[data-artisan-hub-clipper]", state="attached", timeout=30000)
+    page.wait_for_selector("[data-openprinthq-clipper]", state="attached", timeout=30000)
     page.wait_for_timeout(8000)          # Printables shows headless browsers a Cloudflare check first
     shadow_click(page, cdp, "ahc-add")
     try:
@@ -118,7 +118,7 @@ with sync_playwright() as p:
     page2 = ctx.new_page()
     cdp2 = ctx.new_cdp_session(page2)
     page2.goto("https://thangs.com/m/56337", wait_until="domcontentloaded", timeout=60000)
-    page2.wait_for_selector("[data-artisan-hub-clipper]", state="attached", timeout=30000)
+    page2.wait_for_selector("[data-openprinthq-clipper]", state="attached", timeout=30000)
     page2.wait_for_timeout(5000)
     page2.screenshot(path=f"{SHOTS}/1-button-on-a-model-page.png")
     shadow_click(page2, cdp2, "ahc-add")

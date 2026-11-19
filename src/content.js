@@ -1,4 +1,4 @@
-/* The in-page "Add to ArtisanHub" button on model pages of the supported sites. It lives in a closed shadow
+/* The in-page "Add to OpenPrintHQ" button on model pages of the supported sites. It lives in a closed shadow
    root, so the page's styles and scripts cannot reach into it, and it never sees the hub key. */
 /* global AHSites, AHCapture */
 (function () {
@@ -32,7 +32,7 @@
 
   function build() {
     host = document.createElement('div');
-    host.setAttribute('data-artisan-hub-clipper', '');
+    host.setAttribute('data-openprinthq-clipper', '');
     host.style.cssText = 'position:fixed;right:18px;bottom:18px;z-index:2147483646;';
     const root = host.attachShadow({ mode: 'closed' });
     root.innerHTML = `<style>
@@ -50,7 +50,7 @@
       a{color:#bfe6ff}
       .x{background:transparent;border-color:transparent;padding:0 10px;color:rgba(236,243,248,.85)}
     </style>
-    <div class="box"><button class="main" id="ahc-add" title="Add this model to your ArtisanHub"></button>
+    <div class="box"><button class="main" id="ahc-add" title="Add this model to your OpenPrintHQ"></button>
       <span class="msg" id="ahc-msg" hidden></span><button id="ahc-files" hidden>Send files</button><button class="x" id="ahc-x" title="Hide" aria-label="Hide"></button></div>`;
     ui = { add: root.getElementById('ahc-add'), msg: root.getElementById('ahc-msg'), files: root.getElementById('ahc-files'), x: root.getElementById('ahc-x') };
     label(ui.add, 'plus', 'Add to hub');

@@ -11,7 +11,7 @@ const outDir = join(root, 'packages');
 mkdirSync(outDir, { recursive: true });
 const bin = join(root, 'node_modules', '.bin', process.platform === 'win32' ? 'web-ext.cmd' : 'web-ext');
 for (const target of ['chromium', 'firefox']) {
-  const name = `artisan-hub-clipper-${target}-${version}.zip`;
+  const name = `openprinthq-clipper-${target}-${version}.zip`;
   const dest = join(outDir, name);
   if (existsSync(dest)) rmSync(dest);
   execFileSync(bin, ['build', '--source-dir', join(root, 'dist', target), '--artifacts-dir', outDir,
@@ -19,6 +19,6 @@ for (const target of ['chromium', 'firefox']) {
   console.log(`packaged ${dest}`);
 }
 // Source archive for AMO review (it asks for one when code is processed; ours is not, but it is handy).
-const src = join(outDir, `artisan-hub-clipper-source-${version}.zip`);
+const src = join(outDir, `openprinthq-clipper-source-${version}.zip`);
 execFileSync('git', ['archive', '--format=zip', '-o', src, 'HEAD'], { cwd: root, stdio: 'ignore' });
 console.log(`packaged ${src}`);

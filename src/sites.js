@@ -1,4 +1,4 @@
-/* ArtisanHub Clipper: the model sites it knows. Loaded by the background, the content script and the pages.
+/* OpenPrintHQ Clipper: the model sites it knows. Loaded by the background, the content script and the pages.
    Keep this list in step with the hub's backend/app/routers/clipper.py SITES. */
 (function (g) {
   'use strict';
