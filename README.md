@@ -1,7 +1,7 @@
-# ArtisanHub Clipper
+# OpenPrintHQ Clipper
 
 A browser add-on for Firefox, Chrome and Edge (one Manifest V3 code base) that adds 3D models to your
-[ArtisanHub](https://github.com/norjms/artisan-hub) from the page you are looking at, with the designer's license
+[OpenPrintHQ](https://github.com/norjms/artisan-hub) from the page you are looking at, with the designer's license
 and credit. It is the browser end of the hub's "add a model by URL" feature (`docs/add-by-url.md` in the hub repo).
 
 - **Add to hub** button on model pages (in the page, bottom right) and in the toolbar (preview first: title,
