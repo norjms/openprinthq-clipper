@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- The shared look is openprinthq-ui 0.3.0, from `ui/` in `norjms/openprinthq`, where it now lives. Its colours,
+  classes and fonts are those of 0.2.0; only the version in the copied files' first lines changes.
+
 ## 1.1.0 (2026-11-12)
 
 - The ArtisanHub look: the popup, the settings page and the send-files page use artisanhub-ui's glass-dark theme

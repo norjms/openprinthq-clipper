@@ -74,7 +74,7 @@ npm test            # node:test: site matching, page capture (linkedom), hub cli
 npm run lint        # builds, then web-ext lint on the Firefox build
 npm run package     # dist/ -> packages/openprinthq-clipper-{chromium,firefox,source}-<version>.zip
 node test/screenshots.mjs <out> [--store]   # every page with sample data (needs playwright); --store redoes store/screenshots
-npm run sync-ui -- <openprinthq-ui checkout>  # copy the shared look (theme, base classes, fonts) into src/ui
+npm run sync-ui -- <openprinthq checkout>/ui     # copy the shared look (theme, base classes, fonts) into src/ui
 node scripts/build.mjs --hub http://127.0.0.1:8091 --out dist-test   # test build that already has a hub's permission
 ```
 
