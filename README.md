@@ -31,9 +31,9 @@ was built; the pick-the-files page always works.
 
 ### 1. Get a key on your hub
 
-On the hub open **Browser add-on** in the menu (`https://<hub>/add-on`), press **Make add-on key** and copy the key
-and the hub address. The key is yours: it can only add models by link and send their files, lasts a year, and stops
-working when you leave the team or lose the right to add models. Revoke it on the same page.
+On the hub open **Devices** in the menu (`https://<hub>/devices`; the old `/add-on` address redirects there). Under
+**Browser add-on**, press **Make a key** and copy the key and the hub address. The key is yours: it can only add models by link and send their files, lasts a year, and stops
+working when you leave the team or lose the right to add models. Disconnect it on the same page.
 
 ### 2. Install the add-on
 
