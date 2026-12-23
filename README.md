@@ -95,3 +95,9 @@ toolbar popup. The screenshots in `store/screenshots/` come from that run. Resul
 
 Prepared, not submitted: the listings need James's developer accounts. Everything is in `store/` and
 `docs/store-submission.md` (Chrome Web Store, Microsoft Edge Add-ons, addons.mozilla.org listed or unlisted).
+
+## License
+
+The add-on is licensed under the Elastic License 2.0 with the Commons Clause: see [LICENSE](LICENSE). You may use, change and
+share it for free, at home or in your business. You may not sell it or offer it as a paid or hosted service; only James
+Norman may. The bundled fonts and the shared look keep their own licenses: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

@@ -31,6 +31,7 @@ function make(target, manifest) {
   rmSync(dir, { recursive: true, force: true });
   mkdirSync(dir, { recursive: true });
   for (const f of FILES) cpSync(join(root, 'src', f), join(dir, f), { recursive: true });
+  for (const f of ['LICENSE', 'THIRD_PARTY_NOTICES.md']) cpSync(join(root, f), join(dir, f));
   writeFileSync(join(dir, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
   console.log(`built ${dir}`);
 }
