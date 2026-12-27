@@ -2,8 +2,7 @@
 
 ## Unreleased
 
-- License: the Elastic License 2.0 with the Commons Clause (`LICENSE`). Free to use, change and share; only James Norman
-  may sell it. The license and the third-party notices are in both built add-ons.
+- License: the AGPL-3.0 or later (`LICENSE`). The license and the third-party notices are in both built add-ons.
 - The shared look is openprinthq-ui 0.3.0, from `ui/` in `norjms/openprinthq`, where it now lives. Its colours,
   classes and fonts are those of 0.2.0; only the version in the copied files' first lines changes.
 

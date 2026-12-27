@@ -98,6 +98,5 @@ Prepared, not submitted: the listings need James's developer accounts. Everythin
 
 ## License
 
-The add-on is licensed under the Elastic License 2.0 with the Commons Clause: see [LICENSE](LICENSE). You may use, change and
-share it for free, at home or in your business. You may not sell it or offer it as a paid or hosted service; only James
-Norman may. The bundled fonts and the shared look keep their own licenses: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+The add-on is licensed under the GNU Affero General Public License, version 3 or later: see [LICENSE](LICENSE). The
+bundled fonts and the shared look keep their own licenses: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
