@@ -3,11 +3,11 @@
 (function (g) {
   'use strict';
   const SITES = [
-    { id: 'printables', label: 'Printables', hosts: ['printables.com'], files: 'hub',
+    { id: 'printables', label: 'Printables', hosts: ['printables.com'], files: 'browser',
       model: /printables\.com\/(?:[a-z]{2}\/)?model\/(\d+)/i },
     { id: 'thingiverse', label: 'Thingiverse', hosts: ['thingiverse.com'], files: 'hub',
       model: /thingiverse\.com\/thing:(\d+)/i },
-    { id: 'makerworld', label: 'MakerWorld', hosts: ['makerworld.com'], files: 'hub',
+    { id: 'makerworld', label: 'MakerWorld', hosts: ['makerworld.com'], files: 'browser',
       model: /makerworld\.com\/(?:[a-z]{2}(?:-[a-z]{2,4})?\/)?models\/(\d+)/i },
     { id: 'creality', label: 'Creality Cloud', hosts: ['crealitycloud.com'], files: 'hub',
       model: /crealitycloud\.com\/model-detail\/([0-9a-z-]+)/i },

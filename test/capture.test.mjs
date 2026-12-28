@@ -29,6 +29,23 @@ test('license from page text when there is no link', () => {
   assert.equal(C.capturePage(document, 'https://cults3d.com/en/3d-model/a/b').license, 'Private use');
 });
 
+test('titles that carry the maker or the site', () => {
+  assert.deepEqual(C.splitTitle('Desk by the sea by Jane | Download free STL model | Printables.com'), { title: 'Desk by the sea', by: 'Jane' });
+  assert.deepEqual(C.splitTitle('Planter - small - Free 3D Print Model - MakerWorld'), { title: 'Planter - small', by: null });
+  assert.deepEqual(C.splitTitle('Stand by me'), { title: 'Stand by me', by: null });
+  const { document } = parseHTML(`<html><head><meta property="og:title" content="Benchy by Jane | Download free STL model | Printables.com"></head>
+    <body><div>Standard Digital File License</div></body></html>`);
+  const c = C.capturePage(document, 'https://www.printables.com/model/1-benchy');
+  assert.equal(c.title, 'Benchy'); assert.equal(c.designer.name, 'Jane'); assert.equal(c.license, 'Standard Digital File License');
+});
+
+test('licenses by the names Printables and MakerWorld show', () => {
+  for (const t of ['MakerWorld Exclusive License', 'Commercial Use', 'Comm. - No Derivative', 'CC BY-NC-SA 4.0']) {
+    const { document } = parseHTML(`<html><body><p>${t}</p></body></html>`);
+    assert.equal(C.capturePage(document, 'https://makerworld.com/en/models/1').license, t);
+  }
+});
+
 test('cc urls', () => {
   assert.equal(C.ccFromUrl('https://creativecommons.org/publicdomain/zero/1.0/'), 'CC0');
   assert.equal(C.ccFromUrl('https://creativecommons.org/licenses/by/4.0/'), 'CC BY');

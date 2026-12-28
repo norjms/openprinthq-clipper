@@ -40,7 +40,8 @@
   if (d.existing_model_id) chip('Already in hub: adding updates it');
   if (d.files_in_browser) {
     $('filesnote').hidden = false;
-    $('filesnote').textContent = `${d.platform_label} only lets a signed-in browser download. Add it, then press Send files.`;
+    $('filesnote').textContent = d.by_hand ? `Add it, download the files on ${d.platform_label}, then press Send files.`
+      : `${d.platform_label} only lets a signed-in browser download. Add it, then press Send files.`;
   }
   const allow = () => { $('add').disabled = !(d.sellable || $('anyway').checked); };
   if (!d.sellable) { $('nonsell').hidden = false; $('anyway').onchange = allow; }

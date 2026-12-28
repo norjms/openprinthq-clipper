@@ -6,8 +6,8 @@ and credit. It is the browser end of the hub's "add a model by URL" feature (`do
 
 - **Add to hub** button on model pages (in the page, bottom right) and in the toolbar (preview first: title,
   designer, license, whether you may sell prints, already in the hub or not).
-- **Send files** for sites that only let a signed-in browser download (Thangs, MyMiniFactory, Cults3D, paid models
-  anywhere): the add-on tries the site's download with your own sign-in and hands the files to the hub; when the site
+- **Send files** for sites that only let a person download (Printables, MakerWorld, Thangs, MyMiniFactory, Cults3D,
+  paid models anywhere): the add-on tries the site's download with your own sign-in and hands the files to the hub; when the site
   does not allow that, a page opens where you pick or drop the files you downloaded.
 - Any other page or a direct STL/3MF/STEP/OBJ/ZIP link: the toolbar button sends the link and the hub reads it.
 
@@ -15,9 +15,9 @@ and credit. It is the browser end of the hub's "add a model by URL" feature (`do
 
 | Site | Add to hub | Files |
 |---|---|---|
-| Printables | Hub reads the public API | Hub downloads free models |
+| Printables | The add-on sends what the page shows (the site asks that only people read it) | Send files: pick the files you downloaded |
 | Thingiverse | Hub reads the official API (App Token in hub Settings) | Hub downloads |
-| MakerWorld | Hub reads MakerWorld (profiles, filament, hardware) | Hub downloads (MakerWorld account in hub Settings) |
+| MakerWorld | The add-on sends what the page shows (the site asks that only people read it) | Send files: pick the files you downloaded |
 | Creality Cloud | Hub reads the page data | Hub downloads (Creality account in hub Settings) |
 | Thangs | Hub reads Thangs' public JSON | Send files: tries Thangs' download link with your sign-in, else pick the files |
 | MyMiniFactory | Hub reads the object page | Send files: tries `/download/<id>` with your sign-in, else pick the files |

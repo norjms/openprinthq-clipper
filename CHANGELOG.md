@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Printables and MakerWorld: the hub doesn't read these sites anymore, because their terms ask that only people do. The add-on
+  sends the title, designer, license and tags of the page you have open, and Send files takes the files you downloaded.
+  Needs a hub with the same change; an older hub works as before.
+- The page's title without the site's own words, and the designer from it when the page says it nowhere else.
 - License: the AGPL-3.0 or later (`LICENSE`). The license and the third-party notices are in both built add-ons.
 - The shared look is openprinthq-ui 0.3.0, from `ui/` in `norjms/openprinthq`, where it now lives. Its colours,
   classes and fonts are those of 0.2.0; only the version in the copied files' first lines changes.
