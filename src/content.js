@@ -93,7 +93,7 @@
       const d = j.data;
       if (d.status === 'done') {
         const res = d.result || {};
-        say(`${res.created === false ? 'Updated' : 'Added'} ${res.code || ''}: ${res.files || 0} file(s).`, res.model_url);
+        say(`${res.created === false ? 'Updated' : 'Added'} ${res.code || ''}: ${res.files || 0} ${res.files === 1 ? 'file' : 'files'}.`, res.model_url);
         if (res.files_in_browser || job.files_in_browser) ui.files.hidden = false;
         state = 'done'; label(ui.add, 'check', 'In hub');
         return;
@@ -112,7 +112,7 @@
     if (!r.ok) return say(r.error);
     if (r.data.manual) return say('Pick the files you downloaded in the tab that opened.');
     const s = r.data.sent;
-    say(`Sent ${s.added.length} file(s)` + (s.notes && s.notes.length ? ` (${s.notes[0]})` : ''), s.model_url);
+    say(`Sent ${s.added.length} ${s.added.length === 1 ? 'file' : 'files'}` + (s.notes && s.notes.length ? ` (${s.notes[0]})` : ''), s.model_url);
   }
 
   function check() {

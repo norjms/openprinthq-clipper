@@ -58,7 +58,7 @@
       if (!j.ok) { status(j.error, 'err'); return; }
       if (j.data.status === 'done') {
         const res = j.data.result || {};
-        status(`${res.created === false ? 'Updated' : 'Added'} ${res.code || ''}: ${res.images || 0} photos, ${res.files || 0} file(s).`, '');
+        status(`${res.created === false ? 'Updated' : 'Added'} ${res.code || ''}: ${res.images || 0} ${res.images === 1 ? 'photo' : 'photos'}${res.files ? `, ${res.files} ${res.files === 1 ? 'file' : 'files'}` : ''}.`, '');
         if (res.model_url) { $('open').href = res.model_url; $('open').hidden = false; }
         if (res.files_in_browser) $('files').hidden = false;
         return;
@@ -74,7 +74,7 @@
     $('files').disabled = false;
     if (!r.ok) return status(r.error, 'err');
     if (r.data.manual) return status('Pick the downloaded files in the tab that opened.');
-    status(`Sent ${r.data.sent.added.length} file(s).`);
+    status(`Sent ${r.data.sent.added.length} ${r.data.sent.added.length === 1 ? 'file' : 'files'}.`);
   };
   if (d.files_in_browser && d.existing_model_id) $('files').hidden = false;
 })();

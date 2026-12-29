@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Messages count in words: "1 file", "4 photos". New pictures for the stores.
 - Printables and MakerWorld: the hub doesn't read these sites anymore, because their terms ask that only people do. The add-on
   sends the title, designer, license and tags of the page you have open, and Send files takes the files you downloaded.
   Needs a hub with the same change; an older hub works as before.
