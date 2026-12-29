@@ -89,12 +89,11 @@ and Edge 116+.
 `test/loadtest.py` (Playwright, Chromium with the unpacked test build) was run on 2026-11-08 against a throwaway
 non-production hub on a test machine (`127.0.0.1:8091`): connect in Settings, add a Printables model with the in-page
 button, add a Thangs model and send a file through the pick-the-files page, preview a MyMiniFactory model in the
-toolbar popup. The screenshots in `store/screenshots/` come from that run. Results are in the CHANGELOG.
+toolbar popup. Results are in the CHANGELOG.
 
 ## Store submission
 
-Prepared, not submitted: the listings need James's developer accounts. Everything is in `store/` and
-`docs/store-submission.md` (Chrome Web Store, Microsoft Edge Add-ons, addons.mozilla.org listed or unlisted).
+The add-on is not in the browser stores yet. The text for their pages is in `store/`.
 
 ## License
 

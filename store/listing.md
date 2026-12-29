@@ -53,9 +53,6 @@ else, not transferred to third parties.
 
 **Privacy policy:** https://openprinthq.com/privacy (it has a part for the browser add-ons)
 
-**Source:** https://github.com/norjms/openprinthq-clipper (private today: the AGPL notice needs it public, or a source
-package with each version)
+**Source:** https://github.com/norjms/openprinthq-clipper
 
-**Screenshots** (1280x800): store/screenshots/1-button-on-a-model-page.png, 2-added-send-files.png,
-3-settings.png, 4-popup-preview.png, 5-send-files.png. **Icon** store/icon-512.png (128 for Chrome: src/icons/icon-128.png),
-**small promo tile** store/promo-440x280.png.
+**Pictures** (1280 x 800): `npm run build && node test/screenshots.mjs store/screenshots --store`.
