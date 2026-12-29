@@ -19,7 +19,7 @@
       const r = await AHApi.hub.sendFiles(url, files.map((f) => ({ name: f.name, blob: f })));
       $('out').innerHTML = '';
       const p = document.createElement('span');
-      p.textContent = `Added ${r.added.length} file(s) to ${r.code}. ` + (r.notes || []).join(' · ');
+      p.textContent = `Added ${r.added.length} ${r.added.length === 1 ? 'file' : 'files'} to ${r.code}. ` + (r.notes || []).join(' · ');
       const a = document.createElement('a'); a.href = r.model_url; a.target = '_blank'; a.textContent = ' Open in hub';
       $('out').append(p, a);
       files = []; show();
