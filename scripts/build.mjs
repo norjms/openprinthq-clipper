@@ -16,6 +16,8 @@ const out = args.includes('--out') ? args[args.indexOf('--out') + 1] : join(root
 
 const base = JSON.parse(readFileSync(join(root, 'src', 'manifest.base.json'), 'utf8'));
 base.version = pkg.version;
+// Chrome's store and Chrome itself refuse a longer one: developer.chrome.com, manifest "description".
+if (base.description.length > 132) throw new Error(`manifest description: ${base.description.length} of 132 characters`);
 base.host_permissions = [...sites.HOST_PATTERNS];
 if (hubArg) {
   const u = new URL(hubArg);

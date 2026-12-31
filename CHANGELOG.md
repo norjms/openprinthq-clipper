@@ -1,7 +1,10 @@
 # Changelog
 
-## Unreleased
+## 1.2.0 (2026-12-31)
 
+- The first version for the browser stores. The description in the add-on itself is 128 characters: Chrome takes 132 at most, and it had 141.
+- The settings, the popup and the messages name the hub's Devices page, where the key is made now. Send files no longer speaks of a
+  folder that the hub doesn't use anymore.
 - Messages count in words: "1 file", "4 photos". New pictures for the stores.
 - Printables and MakerWorld: the hub doesn't read these sites anymore, because their terms ask that only people do. The add-on
   sends the title, designer, license and tags of the page you have open, and Send files takes the files you downloaded.

@@ -30,7 +30,7 @@
     if (u.protocol === 'http:' && !/^(localhost|127\.|10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.)/.test(u.hostname)) {
       return out('Use https for a hub on the internet (the key would travel in the clear).', 'err');
     }
-    if (!/^ahk_[0-9a-f]+_[\w-]+$/.test(token)) return out('The key looks like ahk_xxxxxxxx_… (make one on the hub\'s Browser add-on page).', 'err');
+    if (!/^ahk_[0-9a-f]+_[\w-]+$/.test(token)) return out('The key looks like ahk_xxxxxxxx_… (make one on the hub\'s Devices page).', 'err');
     const origin = AHApi.originPattern(u.origin);
     // Must run straight from the click: browsers only show the permission prompt for a user action.
     let granted = false;

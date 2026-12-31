@@ -29,7 +29,7 @@
     try { data = text ? JSON.parse(text) : null; } catch (e) { data = { detail: text.slice(0, 200) }; }
     if (!r.ok) {
       const msg = (data && (typeof data.detail === 'string' ? data.detail : JSON.stringify(data.detail))) || r.statusText;
-      throw Object.assign(new Error(r.status === 401 ? `The hub refused the key (${msg}). Make a new one on the hub's Browser add-on page.` : msg), { status: r.status });
+      throw Object.assign(new Error(r.status === 401 ? `The hub refused the key (${msg}). Make a new one on the hub's Devices page.` : msg), { status: r.status });
     }
     return data;
   }
