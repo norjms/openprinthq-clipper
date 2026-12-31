@@ -25,7 +25,7 @@ model.
 ## Your hub
 
 What your hub does with a model (storing it, its license record, photos and files) is up to the person who runs
-that hub. Revoke the add-on key on your hub's Devices page at any time; removing the add-on deletes the
+that hub. Revoke the add-on key on your hub's Browser add-on page at any time; removing the add-on deletes the
 stored address and key from your browser.
 
 ## Contact
