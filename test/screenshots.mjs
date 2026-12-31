@@ -31,7 +31,7 @@ const PREVIEWS = {
     license: 'CC0', license_label: 'Public domain (CC0)', sellable: true, needs_credit: false, paid: false, existing_model_id: null, files_in_browser: false },
   nc: { platform_label: 'MyMiniFactory', title: 'Articulated dragon', creator: 'McGybeer', cover: COVER, license: 'CC BY-NC',
     license_label: 'Creative Commons BY-NC', sellable: false, needs_credit: true, paid: false, existing_model_id: null, files_in_browser: true },
-  files: { platform_label: 'Thangs', title: 'Gridfinity baseplate 6x4', creator: 'Zack Freedman fan remix', cover: COVER, license: 'CC BY',
+  files: { platform_label: 'Thangs', title: 'Gridfinity baseplate 6x4', creator: 'Example Maker', cover: COVER, license: 'CC BY',
     license_label: 'Creative Commons BY', sellable: true, needs_credit: true, paid: false, existing_model_id: null, files_in_browser: true },
 };
 writeFileSync(join(stage, 'ext', 'stub.js'), `(function(){
