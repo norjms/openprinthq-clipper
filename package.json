@@ -1,6 +1,6 @@
 {
   "name": "openprinthq-clipper",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "private": true,
   "description": "Browser add-on (Firefox, Chrome, Edge) that adds 3D models from model sites to an OpenPrintHQ.",
   "license": "AGPL-3.0-or-later",

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.1 (2027-01-01)
+
+- Thangs and MyMiniFactory: as with Printables and MakerWorld, only a person reads these sites now. The hub doesn't read them
+  anymore, the add-on sends what the open page shows, and Send files takes the files you downloaded.
+- Send files no longer tries a site's download with your sign-in. It opens the page where you pick or drop the files.
+
 ## 1.2.0 (2026-12-31)
 
 - The first version for the browser stores. The description in the add-on itself is 128 characters: Chrome takes 132 at most, and it had 141.

@@ -7,8 +7,7 @@ and credit. It is the browser end of the hub's "add a model by URL" feature (`do
 - **Add to hub** button on model pages (in the page, bottom right) and in the toolbar (preview first: title,
   designer, license, whether you may sell prints, already in the hub or not).
 - **Send files** for sites that only let a person download (Printables, MakerWorld, Thangs, MyMiniFactory, Cults3D,
-  paid models anywhere): the add-on tries the site's download with your own sign-in and hands the files to the hub; when the site
-  does not allow that, a page opens where you pick or drop the files you downloaded.
+  paid models anywhere): a page opens where you pick or drop the files you downloaded.
 - Any other page or a direct STL/3MF/STEP/OBJ/ZIP link: the toolbar button sends the link and the hub reads it.
 
 ## What works where
@@ -19,13 +18,10 @@ and credit. It is the browser end of the hub's "add a model by URL" feature (`do
 | Thingiverse | Hub reads the official API (App Token in hub Settings) | Hub downloads |
 | MakerWorld | The add-on sends what the page shows (the site asks that only people read it) | Send files: pick the files you downloaded |
 | Creality Cloud | Hub reads the page data | Hub downloads (Creality account in hub Settings) |
-| Thangs | Hub reads Thangs' public JSON | Send files: tries Thangs' download link with your sign-in, else pick the files |
-| MyMiniFactory | Hub reads the object page | Send files: tries `/download/<id>` with your sign-in, else pick the files |
+| Thangs | The add-on sends what the page shows (the site asks that only people read it) | Send files: pick the files you downloaded |
+| MyMiniFactory | The add-on sends what the page shows (the site asks that only people read it) | Send files: pick the files you downloaded |
 | Cults3D | The add-on sends what the page shows (Cults3D blocks servers), or the hub uses its Cults3D API key | Send files: pick the files you downloaded |
 | Anything else | Toolbar button: the hub reads the page or the file (public sites only) | Hub downloads direct links |
-
-The automatic Send files for Thangs and MyMiniFactory could not be tried without accounts on those sites when this
-was built; the pick-the-files page always works.
 
 ## Install
 
@@ -57,7 +53,7 @@ outside the model sites it can reach. "Connected to <team> as api:<key name>" me
   `crealitycloud.com`, `thangs.com`, `myminifactory.com`, `cults3d.com` and their subdomains), for the in-page
   button and the page capture.
 - `optional_host_permissions` `https://*/*`, `http://*/*`: declared so the add-on can ask for **your hub's address
-  only**, when you press Save and test (and for Thangs' file host when Send files needs it). Nothing is granted until
+  only**, when you press Save and test. Nothing is granted until
   you approve it.
 - `activeTab`: the toolbar button reads the current tab's address when you click it.
 - `storage`: the hub address and key, in extension storage (never in a web page; the in-page button runs in an

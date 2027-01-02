@@ -38,13 +38,3 @@ test('host permissions cover exactly the sites', () => {
   assert.ok(S.HOST_PATTERNS.every((p) => /^https:\/\/(\*\.)?[a-z0-9.]+\/\*$/.test(p)));
   assert.equal(S.HOST_PATTERNS.length, S.SITES.length * 2);
 });
-
-test('download recipes', async () => {
-  const mmf = await S.DOWNLOADS.myminifactory({ id: '17834' });
-  assert.deepEqual(mmf, [{ url: 'https://www.myminifactory.com/download/17834' }]);
-  const th = await S.DOWNLOADS.thangs({ id: '56337' }, async (u) => {
-    assert.equal(u, 'https://thangs.com/api/v2/models/56337/download-url');
-    return { signedUrl: 'https://storage.googleapis.com/x/benchy.stl?sig=1' };
-  });
-  assert.equal(th[0].url, 'https://storage.googleapis.com/x/benchy.stl?sig=1');
-});
