@@ -41,17 +41,6 @@
   }
   const HOST_PATTERNS = SITES.flatMap((s) => s.hosts.flatMap((h) => [`https://${h}/*`, `https://*.${h}/*`]));
 
-  /* Where a signed-in browser can fetch a model's files (best effort; anything else: pick the downloaded files).
-     Each answers a list of {url} or throws. fetchJson(url) fetches with the browser's cookies. */
-  const DOWNLOADS = {
-    myminifactory: async (m) => [{ url: `https://www.myminifactory.com/download/${m.id}` }],
-    thangs: async (m, fetchJson) => {
-      const j = await fetchJson(`https://thangs.com/api/v2/models/${m.id}/download-url`);
-      const u = j && (j.signedUrl || j.url || j.downloadUrl || j.download_url);
-      return u ? [{ url: u }] : [];
-    },
-  };
-
-  g.AHSites = { SITES, MODEL_EXT, siteFor, modelFor, hostOf, isHttp, HOST_PATTERNS, DOWNLOADS };
+  g.AHSites = { SITES, MODEL_EXT, siteFor, modelFor, hostOf, isHttp, HOST_PATTERNS };
 })(typeof globalThis !== 'undefined' ? globalThis : this);
 if (typeof module !== 'undefined') module.exports = globalThis.AHSites;

@@ -17,8 +17,8 @@ Add to hub (on the page or in the toolbar). Your hub gets the title, designer an
 sites that allow it also the description, photos, print settings and model files, and keeps the designer's license and credit with the model, with a dated record of
 the license as the site showed it.
 
-Some sites only let a signed-in person download files. For those, Send files hands the files from your own browser
-to your hub, or lets you pick the files you downloaded.
+Some sites only let a signed-in person download files. For those, download them yourself, and Send files hands the files
+you pick to your hub.
 
 - Preview first: license, whether you may sell prints, credit required, already in your hub
 - Works with any public model file link too (STL, 3MF, STEP, OBJ, ZIP)
@@ -35,12 +35,10 @@ later.
 - activeTab: reads the address of the current tab when the user clicks the toolbar button.
 - Host permissions (printables.com, thingiverse.com, makerworld.com, crealitycloud.com, thangs.com,
   myminifactory.com, cults3d.com): shows the Add to hub button on model pages and reads the model's title, designer,
-  license and photos from the page for sites that only people may read (Printables, MakerWorld) or that block the hub's
-  server; Send files downloads the model with the
-  user's own sign-in on those sites.
+  license and photos from the page for sites that only people may read (Printables, MakerWorld, Thangs,
+  MyMiniFactory) or that block the hub's server. The add-on downloads nothing from these sites.
 - Optional host permissions (https://*/*, http://*/*): requested at run time for exactly one origin, the hub address
-  the user types in, so the add-on can send the model to it. Never requested for any other site except Thangs' file
-  host during Send files.
+  the user types in, so the add-on can send the model to it. Never requested for any other site.
 - Remote code: none. All code is in the package.
 
 **Data use disclosure (Chrome):** Collects "Website content" (title, description, photos, license and file names of
